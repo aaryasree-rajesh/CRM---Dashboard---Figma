@@ -28,5 +28,5 @@ for better user experience in sales teams.
 - Body: Inter
 
 ## Links
-- Figma File: [paste your figma link here]
-- Video Walkthrough: [paste your loom link here]
+- Figma File: https://www.figma.com/design/pVEpbKd3WQhvQKiqIEQpGA/Untitled?node-id=0-1&t=tfVmi2pP8gR1vcnH-1
+- Video Walkthrough: https://www.loom.com/share/33a56e11391a437b8a0c4dba7b763f3a
